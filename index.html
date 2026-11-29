@@ -14,15 +14,26 @@
   <link rel="icon" type="image/svg+xml" href="/fav-icons/favicon.svg" />
   <link rel="manifest" href="/fav-icons/site.webmanifest" />
 
+  <meta name="theme-color" content="#ede7e3" />
+
   <title>3000</title>
-  <script type="module" crossorigin src="/assets/index-BqszPulB.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/index-BqQ7T2Ub.css">
+
+  <!-- Apply the saved (or OS) theme before the app loads, so dark mode doesn't flash white -->
+  <script>
+    (function () {
+      var saved = localStorage.getItem('theme');
+      var dark = saved ? saved === 'dark' : window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+    })();
+  </script>
+  <script type="module" crossorigin src="/assets/index-CX57sFrj.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-Ddr_0jDS.css">
 </head>
 
 <body>
   <noscript>Please enable JavaScript to view this app.</noscript>
 
-  <div id="app"></div>
+  <div id="app"></div>
 </body>
 
 </html>
