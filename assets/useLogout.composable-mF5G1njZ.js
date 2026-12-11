@@ -1,0 +1,1 @@
+import{h as r,i as u,e as s}from"./index-B353w-px.js";function l(){const o=r(),t=u(),e=s(!1);return{logout:async()=>{e.value||(e.value=!0,await t.logout(),o.replace({name:"sign-in"}))},isLoggingOut:e}}export{l as u};
