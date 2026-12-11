@@ -1,1 +1,0 @@
-import{X as o}from"./index-DOhENh9Q.js";const p=(e,{onUploadProgress:t}={})=>o.post("/seller/storage/upload",e,{headers:{"Content-Type":void 0},onUploadProgress:t});export{p as u};
