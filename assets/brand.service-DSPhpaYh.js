@@ -1,0 +1,1 @@
+import{X as a}from"./index-DY-TPqoN.js";async function s(r){return a.get("/brands",{params:{category:r,limit:1e3}})}async function t(r){return a.get("/brands",{params:{search:r,limit:8}})}const e=r=>a.get("/brands/my",{params:r});async function c(r){return a.post("/brands",r)}export{e as a,c,s as g,t as s};

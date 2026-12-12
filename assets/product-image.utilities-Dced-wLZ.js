@@ -1,0 +1,1 @@
+const r="/images/product-placeholder.svg",c={sm:["sm","md","lg"],md:["md","lg","sm"],lg:["lg","md","sm"]},n=(t,o="md")=>{if(typeof t=="string")return t.trim()||r;if(!t||typeof t!="object")return r;const s=(c[o]||c.md).find(d=>t[d]);return s?t[s]:t.url||r},e=(t,o="")=>t&&typeof t=="object"&&t.alt||o,l=t=>{t.target.src.endsWith(r)||(t.target.src=r)};export{n as a,e as g,l as o};
