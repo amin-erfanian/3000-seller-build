@@ -1,0 +1,1 @@
+const e=[{name:"داخلی",value:"domestic"},{name:"وارداتی",value:"imported"}],a=100,l=[{key:"length",label:"طول"},{key:"width",label:"عرض"},{key:"height",label:"ارتفاع"}],n=[{name:"نو",value:"new"},{name:"کارکرده",value:"used"},{name:"بازسازی‌شده",value:"refurbished"}];export{l as A,a as M,e as P,n as V};
