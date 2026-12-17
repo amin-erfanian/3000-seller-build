@@ -1,0 +1,1 @@
+const c=e=>String(e??"").replace(/ي/g,"ی").replace(/ك/g,"ک").replace(/[\s‌]+/g,"").toLowerCase(),s=(e=[],l="")=>{const a=c(l);return a?e.filter(r=>c(r==null?void 0:r.name).includes(a)):e};export{s as f,c as n};
